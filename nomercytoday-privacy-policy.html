@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>오늘은 안 참아! / No Mercy Today! — 개인정보처리방침 · Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 14px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+      background: #FFF6EA;
+      color: #3F352E;
+      line-height: 1.75;
+      -webkit-text-size-adjust: 100%;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border: 2px solid #FFDDB4;
+      border-radius: 20px;
+      padding: 28px 20px;
+      box-shadow: 0 6px 20px rgba(120, 80, 40, 0.08);
+    }
+    .top-title {
+      margin: 0 0 12px;
+      font-size: 1.35rem;
+      color: #C24A18;
+      line-height: 1.35;
+    }
+    .langnav {
+      margin: 0 0 18px;
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .langnav a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
+      padding: 6px 14px;
+      border: 1.5px solid #FFD9A8;
+      border-radius: 999px;
+      text-decoration: none;
+      color: #8A5A2B;
+      background: #FFF6E9;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .langnav a.active {
+      background: #D0642A;
+      border-color: #D0642A;
+      color: #FFFFFF;
+    }
+    section.lang {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 2px dashed #FFDDB4;
+    }
+    section.lang:first-of-type {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 10px;
+    }
+    body.js-ready section.lang {
+      display: none;
+      margin-top: 10px;
+      padding-top: 0;
+      border-top: none;
+    }
+    body.js-ready section.lang.active {
+      display: block;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.35rem;
+      color: #C24A18;
+      line-height: 1.35;
+    }
+    .sub {
+      margin: 0 0 18px;
+      font-size: 0.95rem;
+      color: #8A7358;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 1.06rem;
+      color: #B14A1C;
+    }
+    p, li { font-size: 0.95rem; color: #3F352E; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin: 4px 0; }
+    a { color: #D0642A; text-decoration: underline; word-break: break-all; }
+    .card {
+      margin: 14px 0;
+      padding: 12px 14px;
+      background: #FFF8EE;
+      border: 1px solid #FFE3BE;
+      border-radius: 14px;
+      font-size: 0.93rem;
+    }
+    .date {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px dashed #F0D9B5;
+      font-size: 0.88rem;
+      color: #8D7358;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="top-title">🔨 오늘은 안 참아! · No Mercy Today!</div>
+    <p class="langnav">
+      <a href="#ko" data-lang="ko">한국어</a>
+      <a href="#en" data-lang="en">English</a>
+    </p>
+
+    <!-- ============================ 한국어 ============================ -->
+    <section class="lang" id="ko">
+      <h1>개인정보처리방침 (한국어)</h1>
+      <p class="sub">시행일 2026년 12월 11일</p>
+
+      <div class="card">
+        <strong>한 줄 요약</strong> — 이 앱은 회원가입도, 서버도 없습니다. 사진은 <strong>기기 안에서만</strong> 쓰고
+        어디로도 보내지 않습니다. 광고는 Google AdMob SDK로 표시됩니다.
+      </div>
+
+      <h2>1. 수집하는 개인정보 항목 및 이용 목적</h2>
+      <ul>
+        <li>본 앱(<strong>'오늘은 안 참아!'</strong>, 이하 '앱')은 별도의 회원가입이나 로그인을 요구하지 않으며,
+          이용자의 이름·전화번호·이메일 등 개인정보를 서버로 수집하거나 저장하지 않습니다.</li>
+        <li>앱의 설정값(선택한 언어, 특수 무기·특수 몸통 사용 시간, 누적 점수)은 이용자의
+          <strong>기기 내부 저장소(SharedPreferences)</strong>에만 보관되며, 앱을 삭제하면 함께 사라집니다.</li>
+      </ul>
+
+      <h2>2. 내 사진(갤러리 사진) 처리</h2>
+      <ul>
+        <li>이용자가 고른 사진은 Android <strong>사진 선택기(Photo Picker)</strong>로 가져오며,
+          앱이 갤러리 전체에 접근하는 권한을 요구하지 않습니다.</li>
+        <li>사진은 <strong>이용자의 기기 안에서만</strong> 화면에 그려지는 데 쓰입니다.
+          앱은 사진을 서버나 외부로 전송하지 않고, 사진 원본을 별도로 복사·저장하지도 않습니다.</li>
+        <li>사진은 앱이 화면에 있는 동안 메모리에만 올라가 있으며, 앱을 종료하거나 다른 사진을 고르면 사라집니다.</li>
+        <li>다른 사람의 사진을 이용자 본인의 책임 없이 사용하거나, 타인을 괴롭히는 용도로 쓰지 않도록 주의해 주세요.</li>
+      </ul>
+
+      <h2>3. 제3자 서비스(광고)에 의한 정보 처리</h2>
+      <ul>
+        <li>본 앱은 광고 제공을 위해 <strong>Google AdMob</strong> 서비스를 사용합니다.</li>
+        <li>Google AdMob은 광고 제공과 성과 측정을 위해 기기의 <strong>광고 ID</strong>, 앱 사용 정보,
+          대략적인 위치 정보 등 비식별 정보를 자동으로 수집·처리할 수 있습니다.</li>
+        <li>이 정보는 Google의 정책에 따라 처리되며, 자세한 내용은
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보 보호 및 약관</a>과
+          <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob 데이터 사용 안내</a>에서 확인할 수 있습니다.</li>
+        <li>앱이 사진이나 직접 입력한 대사(내 대사)를 광고주에게 넘기는 일은 없습니다.</li>
+      </ul>
+
+      <h2>4. 이용자의 권리 및 거부 방법</h2>
+      <ul>
+        <li>기기 설정(Android: <strong>설정 → Google → 광고</strong>)에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있습니다.</li>
+        <li>언어 설정은 앱 안 <strong>⚙️ 설정</strong>에서 언제든 바꿀 수 있습니다.</li>
+        <li>앱을 삭제하면 기기에 저장된 설정·점수가 모두 지워집니다.</li>
+      </ul>
+
+      <h2>5. 아동의 개인정보 보호</h2>
+      <ul>
+        <li>본 앱은 만 14세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다.</li>
+        <li>만화풍의 가벼운 타격 놀이를 담은 스트레스 해소 앱으로, 실제 사람을 괴롭히는 용도가 아닙니다.</li>
+      </ul>
+
+      <h2>6. 방침의 변경</h2>
+      <ul>
+        <li>내용이 바뀌면 이 페이지에 변경된 방침과 시행일을 함께 올립니다.</li>
+      </ul>
+
+      <h2>7. 개인정보 보호 관련 문의</h2>
+      <ul>
+        <li>개발자: 냥냥부부</li>
+        <li>문의 이메일: <a href="mailto:nynybubu.dev@gmail.com">nynybubu.dev@gmail.com</a></li>
+      </ul>
+
+      <p class="date">시행일: 2026년 12월 11일</p>
+    </section>
+
+    <!-- ============================ English ============================ -->
+    <section class="lang" id="en">
+      <h1>Privacy Policy (English)</h1>
+      <p class="sub">Effective December 11, 2026</p>
+
+      <div class="card">
+        <strong>The short version</strong> — No sign-up, no servers. Your photos are used
+        <strong>on your device only</strong> and never sent anywhere. Ads are shown with the Google AdMob SDK.
+      </div>
+
+      <h2>1. What we collect</h2>
+      <ul>
+        <li><strong>No Mercy Today!</strong> (the "app") does not ask you to sign up or log in, and does not send your
+          name, phone number, email, or any other personal data to a server.</li>
+        <li>Your settings (chosen language, unlocked special weapons and bodies, hit total) are stored only in the
+          app's <strong>local storage on your device</strong> and disappear when you delete the app.</li>
+      </ul>
+
+      <h2>2. Your photos</h2>
+      <ul>
+        <li>Photos are picked with the Android <strong>Photo Picker</strong>; the app does not request full access to your gallery.</li>
+        <li>Your photo is drawn <strong>on your device only</strong>. The app never uploads it, and never keeps a copy on a server.</li>
+        <li>The photo lives in memory while the app is on screen and is gone when you close the app or pick another photo.</li>
+        <li>Please don't use photos of other people to harass them — this is a playful stress-relief game, not a tool for bullying.</li>
+      </ul>
+
+      <h2>3. Ads (third-party service)</h2>
+      <ul>
+        <li>The app shows ads through <strong>Google AdMob</strong>.</li>
+        <li>AdMob may automatically collect non-identifying information such as your device's <strong>advertising ID</strong>,
+          app usage data, and approximate location, in order to serve and measure ads.</li>
+        <li>This is handled under Google's policies — see
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy &amp; Terms</a> and
+          <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">How AdMob uses data</a>.</li>
+        <li>Your photos and the custom line you type are never shared with advertisers.</li>
+      </ul>
+
+      <h2>4. Your choices</h2>
+      <ul>
+        <li>You can reset your advertising ID or turn off personalized ads in Android
+          <strong>Settings → Google → Ads</strong>.</li>
+        <li>You can change the app language any time in <strong>⚙️ Settings</strong> inside the app.</li>
+        <li>Deleting the app removes everything the app has saved on your device.</li>
+      </ul>
+
+      <h2>5. Children</h2>
+      <ul>
+        <li>The app does not knowingly collect personal information from children under 13 (under 14 in South Korea).</li>
+        <li>It is a cartoon stress-relief game, not a tool for bullying real people.</li>
+      </ul>
+
+      <h2>6. Changes to this policy</h2>
+      <ul>
+        <li>If this policy changes, the updated version and effective date will be posted on this page.</li>
+      </ul>
+
+      <h2>7. Contact</h2>
+      <ul>
+        <li>Developer: NyangNyangBuBu</li>
+        <li>Contact: <a href="mailto:nynybubu.dev@gmail.com">nynybubu.dev@gmail.com</a></li>
+      </ul>
+
+      <p class="date">Effective: December 11, 2026</p>
+    </section>
+  </main>
+  <script>
+    (function () {
+      var supported = ["ko", "en"];
+      function pickLang() {
+        var params = new URLSearchParams(window.location.search);
+        var q = (params.get("lang") || "").toLowerCase().slice(0, 2);
+        if (supported.indexOf(q) !== -1) return q;
+        var h = (window.location.hash || "").replace("#", "").toLowerCase().slice(0, 2);
+        if (supported.indexOf(h) !== -1) return h;
+        var nav = (navigator.language || (navigator.languages && navigator.languages[0]) || "en").toLowerCase();
+        if (nav.indexOf("ko") === 0) return "ko";
+        return "en";
+      }
+      function showLang(lang) {
+        if (supported.indexOf(lang) === -1) lang = "en";
+        document.body.classList.add("js-ready");
+        document.querySelectorAll("section.lang").forEach(function (el) {
+          el.classList.toggle("active", el.id === lang);
+        });
+        document.querySelectorAll(".langnav a[data-lang]").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+      }
+      document.querySelectorAll(".langnav a[data-lang]").forEach(function (btn) {
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+          var lang = btn.getAttribute("data-lang");
+          showLang(lang);
+          if (history.replaceState) history.replaceState(null, "", "#" + lang);
+        });
+      });
+      showLang(pickLang());
+    })();
+  </script>
+</body>
+</html>
